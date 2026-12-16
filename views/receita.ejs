@@ -1,0 +1,186 @@
+```html
+<!DOCTYPE html>
+
+<html lang="pt-br">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Finanças</title>
+
+ <link rel="stylesheet" href="/style.css">
+
+</head>
+
+<body>
+
+<header>
+
+    <h1>Minhas Finanças</h1>
+
+    <nav>
+
+        <a href="/">Dashboard</a>
+
+        <a href="/receitas">Receitas</a>
+
+        <a href="/despesas">Despesas</a>
+
+        <a href="/historico">Histórico</a>
+
+        <a href="/logout">Sair</a>
+
+    </nav>
+
+</header>
+
+<main>
+
+    <!-- ==================== RECEITAS ==================== -->
+
+    <section class="formulario">
+
+        <h2>Adicionar receita</h2>
+
+        <form action="/receitas" method="POST">
+
+            <label>Nome</label>
+
+            <input
+                type="text"
+                name="nomeR"
+                placeholder="Ex: Salário"
+            >
+
+            <label>Valor</label>
+
+            <input
+                type="number"
+                name="valorR"
+                step="0.01"
+                placeholder="Ex: 3500"
+            >
+
+            <label>Data</label>
+
+      <!-- ALTERADO: o navegador envia a data no formato YYYY-MM-DD -->
+<input type="date" name="dataR">
+
+            <button type="submit">
+                Adicionar receita
+            </button>
+
+        </form>
+
+    </section>
+
+
+    <section class="lista">
+
+        <h2>Minhas receitas</h2>
+
+        <!-- Exemplo de receita -->
+
+        <div class="movimento">
+
+            <span>Salário</span>
+            <strong class="receita">
+                + R$ 3.500,00
+            </strong>
+        </div>
+        <div class="movimento">
+            <span>Freelance</span>
+
+            <strong class="receita">
+                + R$ 500,00
+            </strong>
+
+        </div>
+
+    </section>
+    <!-- ==================== DESPESAS ==================== -->
+
+    <section class="formulario">
+
+        <h2>Adicionar despesa</h2>
+
+        <form action="/despesas" method="POST">
+
+            <label>Nome</label>
+
+            <input
+                type="text"
+                name="nomeD"
+                placeholder="Ex: Mercado"
+            >
+
+            <label>Valor</label>
+
+            <input
+                type="number"
+                name="valorD"
+                step="0.01"
+                placeholder="Ex: 100"
+            >
+
+         
+            <label>Data</label>
+<!-- ALTERADO: o navegador envia a data no formato YYYY-MM-DD -->
+<input type="date" name="dataD">
+
+            <button type="submit">
+                Adicionar despesa
+            </button>
+
+        </form>
+
+    </section>
+
+
+    <section class="lista">
+
+        <h2>Minhas despesas</h2>
+
+        <!-- Exemplo de despesas -->
+
+        <div class="movimento">
+
+            <span>Internet</span>
+
+            <strong class="despesa">
+                - R$ 100,00
+            </strong>
+
+        </div>
+
+        <div class="movimento">
+
+            <span>Mercado</span>
+
+            <strong class="despesa">
+                - R$ 250,00
+            </strong>
+
+        </div>
+
+        <div class="movimento">
+
+            <span>Transporte</span>
+
+            <strong class="despesa">
+                - R$ 80,00
+            </strong>
+
+        </div>
+
+    </section>
+
+</main>
+
+</body>
+
+</html>
+```

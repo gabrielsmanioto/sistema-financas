@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro</title>
+    <link rel="stylesheet" href="/cadastro.css">
+</head>
+
+<body class="pagina-login">
+
+    <div class="login-box">
+
+        <h1>Minhas Finanças</h1>
+        <h2>Criar conta</h2>
+
+        <form action="/cadastro" method="POST">
+
+            <label>Nome</label>
+            <input type="text" name="nome">
+
+            <label>E-mail</label>
+            <input type="email" name="email">
+
+            <label>Senha</label>
+            <input type="password" name="senha">
+
+            <button type="submit">Cadastrar</button>
+
+        </form>
+
+        <p>
+            Já possui uma conta?
+            <a href="/login">Entrar</a>
+        </p>
+
+    </div>
+
+</body>
+</html>

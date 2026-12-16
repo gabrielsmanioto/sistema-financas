@@ -1,0 +1,53 @@
+```html
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>Minhas Finanças</h1>
+
+    <nav>
+        <a href="/dashbord">Dashboard</a>
+        <a href="/receita">Receitas</a>
+        <a href="/despesas">Despesas</a>
+        <a href="/historico">Histórico</a>
+    </nav>
+</header>
+
+<main>
+
+    <section class="saldo">
+        <h2>Saldo atual</h2>
+     <p>Saldo atual: R$ <%= Number(resultadoS.saldo).toFixed(2) %></p>
+    </section>
+
+    <section class="cards">
+
+        <div class="card">
+            <h3>Receitas</h3>
+            <p class="receita">
+                R$ <%= Number(resultadoR.valorR).toFixed(2) %>
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Despesas</h3>
+            <p class="despesa">
+                R$ <%= Number(resultadoD.totalD).toFixed(2) %>
+            </p>
+        </div>
+
+    </section>
+
+</main>
+
+</body>
+</html>
+```

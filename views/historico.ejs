@@ -1,0 +1,59 @@
+```html
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Histórico</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>Minhas Finanças</h1>
+
+    <nav>
+        <a href="/dashbord">Dashboard</a>
+        <a href="/receita">Receitas</a>
+        <a href="/despesas">Despesas</a>
+        <a href="/historico">Histórico</a>
+    </nav>
+</header>
+
+<main>
+    <section class="lista">
+
+        <h2>Histórico de movimentações</h2>
+
+        <% if (movimentacoes.length === 0) { %>
+            <p>Nenhuma movimentação cadastrada.</p>
+        <% } %>
+
+        <% movimentacoes.forEach(movimento => { %>
+
+            <div class="movimento">
+                <div>
+                    <strong><%= movimento.descricao %></strong>
+                    <small><%= movimento.data || "Sem data" %></small>
+                </div>
+
+                <% if (movimento.tipo === "despesa") { %>
+                    <strong class="despesa">
+                        -R$ <%= Number(movimento.valor).toFixed(2) %>
+                    </strong>
+                <% } else if (movimento.tipo === "receita") { %>
+                    <strong class="receita">
+                        +R$ <%= Number(movimento.valor).toFixed(2) %>
+                    </strong>
+                <% } %>
+            </div>
+
+        <% }) %>
+
+    </section>
+</main>
+
+</body>
+</html>
+```

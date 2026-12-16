@@ -1,0 +1,70 @@
+
+/* LOGIN E CADASTRO */
+
+.pagina-login {
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.login-box {
+    width: 400px;
+    padding: 35px;
+
+    background: white;
+    border-radius: 10px;
+}
+
+.login-box h1 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.login-box h2 {
+    margin-bottom: 20px;
+}
+
+.login-box form {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.login-box input {
+    padding: 12px;
+
+    border: 1px solid #ccc;
+    border-radius: 6px;
+
+    font-size: 15px;
+    margin-bottom: 10px;
+}
+
+.login-box button {
+    padding: 12px;
+
+    border: none;
+    border-radius: 6px;
+
+    background: #1f2937;
+    color: white;
+
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.login-box button:hover {
+    opacity: 0.9;
+}
+
+.login-box p {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.login-box a {
+    color: #1f2937;
+    font-weight: bold;
+}
